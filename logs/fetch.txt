@@ -1,21 +1,3 @@
-run: schedule Wed Dec  2 06:59:01 UTC 2026
+run: schedule Wed Dec  2 08:15:16 UTC 2026
 GET https://rss.arxiv.org/rss/cs.AI+cs.CL+cs.GT+cs.LG
-attempt 1 failed: HTTP 503 first byte timeout
-<?xml version="1.0" encoding="utf-8"?>
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
- "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
-<html>
-  <head>
-    <title>503 first byte timeout</title>
-  </head>
-  <body>
-    <h1>Error 503 first byte timeout</h1>
-    <p>first byte timeout</p>
-    <h3>Error 54113</h3>
-    <p>Details: cache-dfw-kdal2120059-DFW 1796194788 2113918845</p>
-    <hr>
-    <p>Varnish cache server</p>
-  </body>
-</html>
-
 wrote data/2026-12-02.jsonl: 1041 papers {'new': 414, 'cross': 242, 'replace': 247, 'replace-cross': 138}
