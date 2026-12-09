@@ -1,3 +1,3 @@
-run: schedule Tue Dec  8 22:04:20 UTC 2026
+run: schedule Wed Dec  9 18:56:25 UTC 2026
 GET https://rss.arxiv.org/rss/cs.AI+cs.CL+cs.GT+cs.LG
-wrote data/2026-12-08.jsonl: 1736 papers {'new': 675, 'cross': 405, 'replace': 446, 'replace-cross': 210}
+wrote data/2026-12-09.jsonl: 854 papers {'new': 359, 'cross': 201, 'replace': 181, 'replace-cross': 113}
