@@ -1,3 +1,3 @@
-run: schedule Tue Dec 15 03:33:24 UTC 2026
+run: schedule Tue Dec 15 06:44:20 UTC 2026
 GET https://rss.arxiv.org/rss/cs.AI+cs.CL+cs.GT+cs.LG
-wrote data/2026-12-14.jsonl: 711 papers {'new': 298, 'cross': 198, 'replace': 128, 'replace-cross': 87}
+no papers (no announcement today?); nothing written
